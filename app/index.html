@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Deal Radar — Black Friday 2026, checked live</title>
+<meta name="description" content="37 Black Friday and Cyber Monday deals, each price-checked on 28 Nov 2026 against a live source, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BLACK FRIDAY &middot; CYBER MONDAY 2026</p>
+    <h1>Real Deal Radar</h1>
+    <p class="tagline">Every price on this page was checked this morning against a live
+    source that names the store — and every deal carries an honest verdict:
+    a new low, a strong cut, or a routine sale in a red sticker.</p>
+    <p class="stats" id="stats"></p>
+  </div>
+</header>
+<nav class="controls" aria-label="Find deals">
+  <input id="search" type="search" placeholder="Search a product, store or category&hellip;" autocomplete="off">
+  <div class="chips" id="chips" role="group" aria-label="Category"></div>
+  <div class="selects">
+    <label>Store
+      <select id="store">
+        <option value="">All stores</option>
+      </select>
+    </label>
+    <label>Discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Verdict
+      <select id="signal">
+        <option value="">All verdicts</option>
+        <option value="new-low">New low only</option>
+        <option value="strong">Strong deals only</option>
+        <option value="routine">Routine sales only</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="sort">
+        <option value="pct">Biggest % off</option>
+        <option value="saved">Most dollars saved</option>
+        <option value="price">Lowest price</option>
+        <option value="name">Name A&ndash;Z</option>
+      </select>
+    </label>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+</nav>
+<main id="app"></main>
+<footer>
+  <h2>How we check</h2>
+  <p>Each price was read on 28 Nov 2026 (08:15&ndash;08:30 UTC) from CNN
+  Underscored&rsquo;s Black Friday guide, The Verge&rsquo;s live deals blog, or
+  TechSpot&rsquo;s Black Friday tracker — sources that name the store and the
+  price. The usual price is the list price the same source states, or the
+  discount it states. Nothing here is a guess, a placeholder, or an old
+  sale&rsquo;s price.</p>
+  <p>The verdict is ours, and it is meant to be honest: <strong>NEW
+  LOW</strong> means a source calls it a new low or the lowest price of the
+  year; <strong>STRONG DEAL</strong> means a real cut of 25% or more on a
+  product worth buying; <strong>ROUTINE SALE</strong> means the cut is real
+  but the product goes on sale at every event anyway. Prices move hourly
+  during Black Friday week — check the store page before you buy. All
+  prices in US dollars.</p>
+  <p class="fine">Real Deal Radar is an independent deal board. It is not
+  affiliated with Amazon, Best Buy, Walmart, CNN, The Verge or TechSpot.
+  Store links open the store&rsquo;s own search for the product.</p>
+</footer>
+</body>
+</html>
